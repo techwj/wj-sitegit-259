@@ -1,0 +1,70 @@
+{
+  "siteId": "child-nutrition-combo",
+  "generatedAt": "2026-06-05T18:22:20.498386",
+  "categories": [
+    "beginner-child-nutrition-combo",
+    "advanced-child-nutrition-combo",
+    "tips-child-nutrition-combo",
+    "history-child-nutrition-combo",
+    "trending-child-nutrition-combo",
+    "tutorials-child-nutrition-combo"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-child-nutrition-combo",
+      "category_name": "Beginner Child Nutrition Combo"
+    },
+    {
+      "category_slug": "advanced-child-nutrition-combo",
+      "category_name": "Advanced Child Nutrition Combo"
+    },
+    {
+      "category_slug": "tips-child-nutrition-combo",
+      "category_name": "Child Nutrition Combo Tips"
+    },
+    {
+      "category_slug": "history-child-nutrition-combo",
+      "category_name": "Child Nutrition Combo History"
+    },
+    {
+      "category_slug": "trending-child-nutrition-combo",
+      "category_name": "Trending Child Nutrition Combo"
+    },
+    {
+      "category_slug": "tutorials-child-nutrition-combo",
+      "category_name": "Child Nutrition Combo Tutorials"
+    }
+  ],
+  "articleCount": 108,
+  "design": {
+    "site_id": "child-nutrition-combo",
+    "color_scheme": {
+      "name": "Forest Green",
+      "primary": "#166534",
+      "secondary": "#22c55e",
+      "accent": "#86efac",
+      "background": "#f0fdf4",
+      "text": "#14532d",
+      "light": "#dcfce7"
+    },
+    "font": {
+      "name": "Playfair Display",
+      "family": "'Playfair Display', serif",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+Pro:wght@400;600&display=swap');"
+    },
+    "layout": "centered-narrow",
+    "border_radius": "0px",
+    "box_shadow": "0 1px 3px rgba(0,0,0,0.1)",
+    "article_card_style": "grid",
+    "header_style": "sticky",
+    "footer_style": "standard",
+    "modules": [
+      "about-widget",
+      "featured-section",
+      "newsletter-signup",
+      "popular-tags"
+    ],
+    "site_title": "Child Nutrition Combo Central",
+    "articles_per_row": 3
+  }
+}
